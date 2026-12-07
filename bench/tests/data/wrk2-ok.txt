@@ -1,0 +1,40 @@
+Running 20s test @ https://abc123.execute-api.us-east-1.amazonaws.com/ping
+  4 threads and 4 connections
+  Thread calibration: mean lat.: 14.512ms, rate sampling interval: 10ms
+  Thread calibration: mean lat.: 15.103ms, rate sampling interval: 10ms
+  Thread calibration: mean lat.: 13.870ms, rate sampling interval: 10ms
+  Thread calibration: mean lat.: 1.02s, rate sampling interval: 10ms
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    15.21ms    3.10ms  48.13ms   88.20%
+    Req/Sec     12.95     35.12   111.00     88.40%
+  Latency Distribution (HdrHistogram - Recorded Latency)
+ 50.000%   14.62ms
+ 75.000%   16.01ms
+ 90.000%   18.30ms
+ 99.000%   29.87ms
+ 99.900%   48.13ms
+ 99.990%   48.13ms
+ 99.999%   48.13ms
+100.000%   48.13ms
+
+  Detailed Percentile spectrum:
+       Value   Percentile   TotalCount 1/(1-Percentile)
+
+      11.200     0.000000            1         1.00
+      13.511     0.100000           50         1.11
+      14.623     0.500000          251         2.00
+      16.015     0.750000          376         4.00
+      18.303     0.900000          451        10.00
+      21.007     0.950000          476        20.00
+      29.871     0.990000          496       100.00
+      48.127     0.999000          500      1000.00
+      48.127     1.000000          500          inf
+#[Mean    =       15.210, StdDeviation   =        3.104]
+#[Max     =       48.128, Total count    =          500]
+#[Buckets =           27, SubBuckets     =         2048]
+----------------------------------------------------------
+  1001 requests in 20.00s, 412.30KB read
+  Socket errors: connect 0, read 1, write 0, timeout 2
+  Non-2xx or 3xx responses: 3
+Requests/sec:     50.05
+Transfer/sec:     20.61KB

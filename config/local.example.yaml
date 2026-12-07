@@ -1,0 +1,2 @@
+# Copie para config/local.yaml (ignorado pelo Git). Tambem vale a variavel BENCH_ALERT_EMAIL.
+alert_email: voce@exemplo.com

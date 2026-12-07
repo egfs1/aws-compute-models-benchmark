@@ -1,0 +1,53 @@
+{
+  "runs": [
+    "bateria/2026-11-17-noite-220005",
+    "bateria/2026-11-18-manha-080028",
+    "bateria/2026-11-18-noite-220004",
+    "bateria/2026-11-18-tarde-150001",
+    "bateria/2026-11-19-manha-080028",
+    "bateria/2026-11-19-noite-220004",
+    "bateria/2026-11-19-tarde-150001",
+    "bateria/2026-11-20-manha-080028",
+    "bateria/2026-11-20-noite-220004",
+    "bateria/2026-11-20-tarde-150001"
+  ],
+  "tests": 720,
+  "excluded_attempts": 0,
+  "percentiles": [
+    "p50",
+    "p90",
+    "p95",
+    "p99"
+  ],
+  "compared": [
+    "p50",
+    "p95",
+    "p99"
+  ],
+  "period_percentiles": [
+    "p50",
+    "p99"
+  ],
+  "alpha": 0.05,
+  "bootstrap": {
+    "resamples": 10000,
+    "level": 0.95,
+    "seed": 20261115
+  },
+  "peak_ms": 500.0,
+  "cliff_limits": [
+    [
+      0.147,
+      "desprezivel"
+    ],
+    [
+      0.33,
+      "pequeno"
+    ],
+    [
+      0.474,
+      "medio"
+    ]
+  ],
+  "warnings": []
+}

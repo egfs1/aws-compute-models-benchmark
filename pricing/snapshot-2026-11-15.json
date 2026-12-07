@@ -1,0 +1,194 @@
+{
+  "region": "us-east-1",
+  "created": "2026-11-15",
+  "free_tier": "ignorado",
+  "missing": [],
+  "prices": {
+    "lambda.request": {
+      "usd": 2e-07,
+      "unit": "Requests",
+      "tiers": null,
+      "sku": "GU2ZS9HVP6QTQ7KE",
+      "service": "AWSLambda",
+      "usagetype": "Request",
+      "what": "requisicao da Lambda",
+      "description": "AWS Lambda - Total Requests - US East (Northern Virginia)",
+      "publication_date": "2026-11-11T22:30:04Z",
+      "source": "bulk"
+    },
+    "lambda.gb_second": {
+      "usd": 1.66667e-05,
+      "unit": "Lambda-GB-Second",
+      "tiers": [
+        {
+          "begin": 0.0,
+          "end": 6000000000.0,
+          "usd": 1.66667e-05,
+          "unit": "Lambda-GB-Second",
+          "description": "AWS Lambda - Total Compute - US East (Northern Virginia)-Tier-1",
+          "rate_code": "TG3M4CAGBA3NYQBH.JRTCKXETXF.CUKFZ388N3"
+        },
+        {
+          "begin": 6000000000.0,
+          "end": 15000000000.0,
+          "usd": 1.5e-05,
+          "unit": "Lambda-GB-Second",
+          "description": "AWS Lambda - Total Compute - US East (Northern Virginia)-Tier-2",
+          "rate_code": "TG3M4CAGBA3NYQBH.JRTCKXETXF.QZE2SB4KVB"
+        },
+        {
+          "begin": 15000000000.0,
+          "end": null,
+          "usd": 1.33334e-05,
+          "unit": "Lambda-GB-Second",
+          "description": "AWS Lambda - Total Compute - US East (Northern Virginia)-Tier-3",
+          "rate_code": "TG3M4CAGBA3NYQBH.JRTCKXETXF.V7R92EXG27"
+        }
+      ],
+      "sku": "TG3M4CAGBA3NYQBH",
+      "service": "AWSLambda",
+      "usagetype": "Lambda-GB-Second",
+      "what": "duracao da Lambda x86 (GB-s)",
+      "description": "AWS Lambda - Total Compute - US East (Northern Virginia)-Tier-1",
+      "publication_date": "2026-11-11T22:30:04Z",
+      "source": "bulk"
+    },
+    "lambda.pc_gb_second": {
+      "usd": 4.1667e-06,
+      "unit": "Lambda-GB-Second",
+      "tiers": null,
+      "sku": "BMKCD2ZCEYKTYYCB",
+      "service": "AWSLambda",
+      "usagetype": "Lambda-Provisioned-Concurrency",
+      "what": "PC configurado (GB-s)",
+      "description": "AWS Lambda - Provisioned Concurrency - US East (N. Virginia)",
+      "publication_date": "2026-11-11T22:30:04Z",
+      "source": "bulk"
+    },
+    "lambda.pc_duration_gb_second": {
+      "usd": 9.7222e-06,
+      "unit": "Lambda-GB-Second",
+      "tiers": null,
+      "sku": "ZZF88MXYPS4DGSEZ",
+      "service": "AWSLambda",
+      "usagetype": "Lambda-Provisioned-GB-Second",
+      "what": "duracao das invocacoes no PC (GB-s)",
+      "description": "AWS Lambda - Total Compute (Provisioned) - US East (N. Virginia)",
+      "publication_date": "2026-11-11T22:30:04Z",
+      "source": "bulk"
+    },
+    "apigw.http_request": {
+      "usd": 1e-06,
+      "unit": "Requests",
+      "tiers": [
+        {
+          "begin": 0.0,
+          "end": 300000000.0,
+          "usd": 1e-06,
+          "unit": "Requests",
+          "description": "$1/million requests - API Gateway HTTP API (first 300 million)",
+          "rate_code": "FC2TWT2UEPTBKVBX.JRTCKXETXF.9NXBCPDZYR"
+        },
+        {
+          "begin": 300000000.0,
+          "end": null,
+          "usd": 9e-07,
+          "unit": "Requests",
+          "description": "$0.9/million requests - API Gateway HTTP API (more than 300 million)",
+          "rate_code": "FC2TWT2UEPTBKVBX.JRTCKXETXF.Y5DREYKEMT"
+        }
+      ],
+      "sku": "FC2TWT2UEPTBKVBX",
+      "service": "AmazonApiGateway",
+      "usagetype": "USE1-ApiGatewayHttpRequest",
+      "what": "requisicao do HTTP API",
+      "description": "$1/million requests - API Gateway HTTP API (first 300 million)",
+      "publication_date": "2026-11-12T21:59:20Z",
+      "source": "bulk"
+    },
+    "fargate.vcpu_hour": {
+      "usd": 0.04048,
+      "unit": "hours",
+      "tiers": null,
+      "sku": "8CESGAFWKAJ98PME",
+      "service": "AmazonECS",
+      "usagetype": "USE1-Fargate-vCPU-Hours:perCPU",
+      "what": "vCPU-hora do Fargate",
+      "description": "AWS Fargate - vCPU - US East (N.Virginia)",
+      "publication_date": "2026-11-11T23:46:23Z",
+      "source": "bulk"
+    },
+    "fargate.gb_hour": {
+      "usd": 0.004445,
+      "unit": "hours",
+      "tiers": null,
+      "sku": "PBZNQUSEXZUC34C9",
+      "service": "AmazonECS",
+      "usagetype": "USE1-Fargate-GB-Hours",
+      "what": "GB-hora do Fargate",
+      "description": "AWS Fargate - Memory  - US East (N.Virginia)",
+      "publication_date": "2026-11-11T23:46:23Z",
+      "source": "bulk"
+    },
+    "alb.hour": {
+      "usd": 0.0225,
+      "unit": "Hrs",
+      "tiers": null,
+      "sku": "37CUWUT8GSNQEPUV",
+      "service": "AWSELB",
+      "usagetype": "LoadBalancerUsage",
+      "what": "hora do ALB",
+      "description": "$0.0225 per Application LoadBalancer-hour (or partial hour)",
+      "publication_date": "2026-11-11T15:36:21Z",
+      "source": "bulk"
+    },
+    "alb.lcu_hour": {
+      "usd": 0.008,
+      "unit": "LCU-Hrs",
+      "tiers": null,
+      "sku": "P2XGEJ8N3KU52WA8",
+      "service": "AWSELB",
+      "usagetype": "LCUUsage",
+      "what": "LCU-hora do ALB",
+      "description": "$0.008 per used Application load balancer capacity unit-hour (or partial hour)",
+      "publication_date": "2026-11-11T15:36:21Z",
+      "source": "bulk"
+    },
+    "vpc.public_ipv4_hour": {
+      "usd": 0.005,
+      "unit": "Hrs",
+      "tiers": null,
+      "sku": "4GQUNXTFWVSGPUZK",
+      "service": "AmazonVPC",
+      "usagetype": "USE1-PublicIPv4:InUseAddress",
+      "what": "IPv4 publico em uso (hora)",
+      "description": "$0.005 per In-use public IPv4 address per hour",
+      "publication_date": "2026-11-05T18:19:45Z",
+      "source": "bulk"
+    },
+    "ec2.c7a.medium_hour": {
+      "usd": 0.05132,
+      "unit": "Hrs",
+      "tiers": null,
+      "sku": "Q8JU9GTF3N82NUG8",
+      "service": "AmazonEC2",
+      "usagetype": "BoxUsage:c7a.medium",
+      "description": "$0.05132 per On Demand Linux c7a.medium Instance Hour",
+      "publication_date": "2026-11-14T01:29:26Z",
+      "source": "query",
+      "what": "hora da c7a.medium"
+    },
+    "ebs.gp3_gb_month": {
+      "usd": 0.08,
+      "unit": "GB-Mo",
+      "tiers": null,
+      "sku": "JG3KUJMBRGHV3N8G",
+      "service": "AmazonEC2",
+      "usagetype": "EBS:VolumeUsage.gp3",
+      "description": "$0.08 per GB-month of General Purpose (gp3) provisioned storage - US East (N. Virginia)",
+      "publication_date": "2026-11-14T01:29:26Z",
+      "source": "query",
+      "what": "GB-mes do EBS gp3"
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "runs": [
+    "piloto-memoria/2026-11-16-manha-080028",
+    "piloto-memoria/2026-11-16-tarde-150001",
+    "piloto-memoria/2026-11-16-noite-220004"
+  ],
+  "pricing": "snapshot-2026-11-15.json",
+  "criterion_ms": 100.0,
+  "chosen_memory_mb": 1769,
+  "choices": [
+    {
+      "limit_ms": 50.0,
+      "memory_mb": 1024,
+      "rule": "nenhuma cumpre em todos: a que cumpre em mais cenarios, e no empate a mais barata",
+      "table": [
+        {
+          "memory_mb": 128,
+          "scenarios": 18,
+          "within_limit": 6,
+          "all_within": false,
+          "cost_mean": 1.7775035707782916,
+          "cost_complete": true,
+          "p95_worst_ms": 713.727
+        },
+        {
+          "memory_mb": 256,
+          "scenarios": 18,
+          "within_limit": 6,
+          "all_within": false,
+          "cost_mean": 1.7548605581052306,
+          "cost_complete": true,
+          "p95_worst_ms": 368.383
+        },
+        {
+          "memory_mb": 512,
+          "scenarios": 18,
+          "within_limit": 12,
+          "all_within": false,
+          "cost_mean": 1.7350707128227727,
+          "cost_complete": true,
+          "p95_worst_ms": 192.383
+        },
+        {
+          "memory_mb": 1024,
+          "scenarios": 18,
+          "within_limit": 12,
+          "all_within": false,
+          "cost_mean": 1.727546423586987,
+          "cost_complete": true,
+          "p95_worst_ms": 108.671
+        },
+        {
+          "memory_mb": 1769,
+          "scenarios": 18,
+          "within_limit": 12,
+          "all_within": false,
+          "cost_mean": 1.8319185299294578,
+          "cost_complete": true,
+          "p95_worst_ms": 76.479
+        }
+      ]
+    },
+    {
+      "limit_ms": 100.0,
+      "memory_mb": 1769,
+      "rule": "mais barata entre as que cumprem o limite em todos os cenarios",
+      "table": [
+        {
+          "memory_mb": 128,
+          "scenarios": 18,
+          "within_limit": 6,
+          "all_within": false,
+          "cost_mean": 1.7775035707782916,
+          "cost_complete": true,
+          "p95_worst_ms": 713.727
+        },
+        {
+          "memory_mb": 256,
+          "scenarios": 18,
+          "within_limit": 12,
+          "all_within": false,
+          "cost_mean": 1.7548605581052306,
+          "cost_complete": true,
+          "p95_worst_ms": 368.383
+        },
+        {
+          "memory_mb": 512,
+          "scenarios": 18,
+          "within_limit": 12,
+          "all_within": false,
+          "cost_mean": 1.7350707128227727,
+          "cost_complete": true,
+          "p95_worst_ms": 192.383
+        },
+        {
+          "memory_mb": 1024,
+          "scenarios": 18,
+          "within_limit": 12,
+          "all_within": false,
+          "cost_mean": 1.727546423586987,
+          "cost_complete": true,
+          "p95_worst_ms": 108.671
+        },
+        {
+          "memory_mb": 1769,
+          "scenarios": 18,
+          "within_limit": 18,
+          "all_within": true,
+          "cost_mean": 1.8319185299294578,
+          "cost_complete": true,
+          "p95_worst_ms": 76.479
+        }
+      ]
+    },
+    {
+      "limit_ms": 200.0,
+      "memory_mb": 1024,
+      "rule": "mais barata entre as que cumprem o limite em todos os cenarios",
+      "table": [
+        {
+          "memory_mb": 128,
+          "scenarios": 18,
+          "within_limit": 12,
+          "all_within": false,
+          "cost_mean": 1.7775035707782916,
+          "cost_complete": true,
+          "p95_worst_ms": 713.727
+        },
+        {
+          "memory_mb": 256,
+          "scenarios": 18,
+          "within_limit": 12,
+          "all_within": false,
+          "cost_mean": 1.7548605581052306,
+          "cost_complete": true,
+          "p95_worst_ms": 368.383
+        },
+        {
+          "memory_mb": 512,
+          "scenarios": 18,
+          "within_limit": 18,
+          "all_within": true,
+          "cost_mean": 1.7350707128227727,
+          "cost_complete": true,
+          "p95_worst_ms": 192.383
+        },
+        {
+          "memory_mb": 1024,
+          "scenarios": 18,
+          "within_limit": 18,
+          "all_within": true,
+          "cost_mean": 1.727546423586987,
+          "cost_complete": true,
+          "p95_worst_ms": 108.671
+        },
+        {
+          "memory_mb": 1769,
+          "scenarios": 18,
+          "within_limit": 18,
+          "all_within": true,
+          "cost_mean": 1.8319185299294578,
+          "cost_complete": true,
+          "p95_worst_ms": 76.479
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

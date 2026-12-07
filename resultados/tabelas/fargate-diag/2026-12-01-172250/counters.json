@@ -1,0 +1,1463 @@
+[
+  {
+    "step": "01-v1m-cpu-media-200rps",
+    "variant": "v1m",
+    "task": "bbf4489f13dc4310b74975233798a921",
+    "start": {
+      "diag": "start",
+      "t": 1796146419928,
+      "pid": 1,
+      "variant": "v1m",
+      "vcpus_seen": 1,
+      "cpu_model": "AMD EPYC 9R14",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:blkio:/ecs/bbf4489f13dc4310b74975233798a921/bbf4489f13dc4310b74975233798a921-2180324044",
+        "11:misc:/ecs/bbf4489f13dc4310b74975233798a921/bbf4489f13dc4310b74975233798a921-2180324044",
+        "10:pids:/ecs/bbf4489f13dc4310b74975233798a921/bbf4489f13dc4310b74975233798a921-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "bbf4489f13dc4310b74975233798a921",
+      "az": "us-east-1a",
+      "limits": {
+        "CPU": 1,
+        "Memory": 2048
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.0.56"
+      ]
+    },
+    "seconds": 480,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 0,
+      "others_j": 2.87,
+      "self_j": 28.86,
+      "idle_j": 69.83,
+      "iowait_j": 0.03,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 4.46,
+      "mon_delay_ms": 0.31,
+      "psi_cpu_ms": 10.36,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.39,
+      "drift_ms": 0.66,
+      "main_lag_ms": 18.95
+    },
+    "vcpus_seen": 1
+  },
+  {
+    "step": "01-v1m-cpu-media-200rps",
+    "variant": "v1m",
+    "task": "3f6f37749a3f49a3b681746d35451581",
+    "start": {
+      "diag": "start",
+      "t": 1796146420623,
+      "pid": 1,
+      "variant": "v1m",
+      "vcpus_seen": 2,
+      "cpu_model": "Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:misc:/ecs/3f6f37749a3f49a3b681746d35451581/3f6f37749a3f49a3b681746d35451581-2180324044",
+        "11:memory:/ecs/3f6f37749a3f49a3b681746d35451581/3f6f37749a3f49a3b681746d35451581-2180324044",
+        "10:cpu,cpuacct:/ecs/3f6f37749a3f49a3b681746d35451581/3f6f37749a3f49a3b681746d35451581-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "3f6f37749a3f49a3b681746d35451581",
+      "az": "us-east-1b",
+      "limits": {
+        "CPU": 1,
+        "Memory": 2048
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.1.245"
+      ]
+    },
+    "seconds": 480,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 2.13,
+      "others_j": 3.47,
+      "self_j": 53.14,
+      "idle_j": 141.9,
+      "iowait_j": 0.03,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 0.99,
+      "mon_delay_ms": 0.22,
+      "psi_cpu_ms": 3.94,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.18,
+      "drift_ms": 1.02,
+      "main_lag_ms": 23.07
+    },
+    "vcpus_seen": 2
+  },
+  {
+    "step": "01-v1m-cpu-media-200rps",
+    "variant": "v1m",
+    "task": "7acb49b171d643afb3178771c5d06d08",
+    "start": {
+      "diag": "start",
+      "t": 1796146420470,
+      "pid": 1,
+      "variant": "v1m",
+      "vcpus_seen": 2,
+      "cpu_model": "Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:cpuset:/ecs/7acb49b171d643afb3178771c5d06d08/7acb49b171d643afb3178771c5d06d08-2180324044",
+        "11:net_cls,net_prio:/ecs/7acb49b171d643afb3178771c5d06d08/7acb49b171d643afb3178771c5d06d08-2180324044",
+        "10:freezer:/ecs/7acb49b171d643afb3178771c5d06d08/7acb49b171d643afb3178771c5d06d08-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "7acb49b171d643afb3178771c5d06d08",
+      "az": "us-east-1a",
+      "limits": {
+        "CPU": 1,
+        "Memory": 2048
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.0.213"
+      ]
+    },
+    "seconds": 480,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 0.25,
+      "others_j": 0.64,
+      "self_j": 52.36,
+      "idle_j": 144.84,
+      "iowait_j": 0.03,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 0.81,
+      "mon_delay_ms": 0.18,
+      "psi_cpu_ms": 3.38,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.11,
+      "drift_ms": 0.68,
+      "main_lag_ms": 22.71
+    },
+    "vcpus_seen": 2
+  },
+  {
+    "step": "01-v1m-cpu-media-200rps",
+    "variant": "v1m",
+    "task": "2027444f362f42d0b38b0d4776582212",
+    "start": {
+      "diag": "start",
+      "t": 1796146421036,
+      "pid": 1,
+      "variant": "v1m",
+      "vcpus_seen": 2,
+      "cpu_model": "Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:freezer:/ecs/2027444f362f42d0b38b0d4776582212/2027444f362f42d0b38b0d4776582212-2180324044",
+        "11:hugetlb:/ecs/2027444f362f42d0b38b0d4776582212/2027444f362f42d0b38b0d4776582212-2180324044",
+        "10:perf_event:/ecs/2027444f362f42d0b38b0d4776582212/2027444f362f42d0b38b0d4776582212-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "2027444f362f42d0b38b0d4776582212",
+      "az": "us-east-1b",
+      "limits": {
+        "CPU": 1,
+        "Memory": 2048
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.1.190"
+      ]
+    },
+    "seconds": 489,
+    "paused_seconds": 4,
+    "paused_in_boundary": 4,
+    "paused": {
+      "steal_j": 75.25,
+      "others_j": 6,
+      "self_j": 43.5,
+      "idle_j": 98.75,
+      "iowait_j": 0.25,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 15.23,
+      "mon_delay_ms": 1.45,
+      "psi_cpu_ms": 15.6,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 2.99,
+      "drift_ms": 4.5,
+      "main_lag_ms": 372.25
+    },
+    "normal": {
+      "steal_j": 0.81,
+      "others_j": 0.76,
+      "self_j": 52.77,
+      "idle_j": 143.65,
+      "iowait_j": 0.03,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 1.02,
+      "mon_delay_ms": 0.15,
+      "psi_cpu_ms": 3.82,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.14,
+      "drift_ms": 0.77,
+      "main_lag_ms": 22.46
+    },
+    "vcpus_seen": 2
+  },
+  {
+    "step": "02-v2m-cpu-media-200rps",
+    "variant": "v2m",
+    "task": "c1a6aca7890f4b9e920f4008d9e863cc",
+    "start": {
+      "diag": "start",
+      "t": 1796147046196,
+      "pid": 1,
+      "variant": "v2m",
+      "vcpus_seen": 2,
+      "cpu_model": "Intel(R) Xeon(R) 6975P-C",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:devices:/ecs/c1a6aca7890f4b9e920f4008d9e863cc/c1a6aca7890f4b9e920f4008d9e863cc-2180324044",
+        "11:memory:/ecs/c1a6aca7890f4b9e920f4008d9e863cc/c1a6aca7890f4b9e920f4008d9e863cc-2180324044",
+        "10:blkio:/ecs/c1a6aca7890f4b9e920f4008d9e863cc/c1a6aca7890f4b9e920f4008d9e863cc-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "c1a6aca7890f4b9e920f4008d9e863cc",
+      "az": "us-east-1b",
+      "limits": {
+        "CPU": 2,
+        "Memory": 4096
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.1.59"
+      ]
+    },
+    "seconds": 480,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 0.02,
+      "others_j": 1.62,
+      "self_j": 28.84,
+      "idle_j": 169.66,
+      "iowait_j": 0.04,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 0.26,
+      "mon_delay_ms": 0.04,
+      "psi_cpu_ms": 1.88,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.17,
+      "drift_ms": 0.15,
+      "main_lag_ms": 19.82
+    },
+    "vcpus_seen": 2
+  },
+  {
+    "step": "02-v2m-cpu-media-200rps",
+    "variant": "v2m",
+    "task": "5197b9d942b34f33a32eafd86f023afb",
+    "start": {
+      "diag": "start",
+      "t": 1796147046229,
+      "pid": 1,
+      "variant": "v2m",
+      "vcpus_seen": 2,
+      "cpu_model": "Intel(R) Xeon(R) Platinum 8488C",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:freezer:/ecs/5197b9d942b34f33a32eafd86f023afb/5197b9d942b34f33a32eafd86f023afb-2180324044",
+        "11:hugetlb:/ecs/5197b9d942b34f33a32eafd86f023afb/5197b9d942b34f33a32eafd86f023afb-2180324044",
+        "10:cpuset:/ecs/5197b9d942b34f33a32eafd86f023afb/5197b9d942b34f33a32eafd86f023afb-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "5197b9d942b34f33a32eafd86f023afb",
+      "az": "us-east-1b",
+      "limits": {
+        "CPU": 2,
+        "Memory": 4096
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.1.165"
+      ]
+    },
+    "seconds": 480,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 0.02,
+      "others_j": -1.6,
+      "self_j": 35.16,
+      "idle_j": 162.37,
+      "iowait_j": 0.04,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 0.42,
+      "mon_delay_ms": 0.08,
+      "psi_cpu_ms": 2.77,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.22,
+      "drift_ms": 0.51,
+      "main_lag_ms": 19.55
+    },
+    "vcpus_seen": 2
+  },
+  {
+    "step": "02-v2m-cpu-media-200rps",
+    "variant": "v2m",
+    "task": "e920f1fe2650487fb17e33910f6f6260",
+    "start": {
+      "diag": "start",
+      "t": 1796147047069,
+      "pid": 1,
+      "variant": "v2m",
+      "vcpus_seen": 2,
+      "cpu_model": "AMD EPYC 7R13 Processor",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:misc:/ecs/e920f1fe2650487fb17e33910f6f6260/e920f1fe2650487fb17e33910f6f6260-2180324044",
+        "11:freezer:/ecs/e920f1fe2650487fb17e33910f6f6260/e920f1fe2650487fb17e33910f6f6260-2180324044",
+        "10:devices:/ecs/e920f1fe2650487fb17e33910f6f6260/e920f1fe2650487fb17e33910f6f6260-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "e920f1fe2650487fb17e33910f6f6260",
+      "az": "us-east-1a",
+      "limits": {
+        "CPU": 2,
+        "Memory": 4096
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.0.237"
+      ]
+    },
+    "seconds": 480,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 0.01,
+      "others_j": 7.32,
+      "self_j": 30.74,
+      "idle_j": 167.03,
+      "iowait_j": 0.03,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 0.39,
+      "mon_delay_ms": 0.07,
+      "psi_cpu_ms": 2.97,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.11,
+      "drift_ms": 0.54,
+      "main_lag_ms": 20.68
+    },
+    "vcpus_seen": 2
+  },
+  {
+    "step": "02-v2m-cpu-media-200rps",
+    "variant": "v2m",
+    "task": "f00b37960522480fb92560b72a013690",
+    "start": {
+      "diag": "start",
+      "t": 1796147060865,
+      "pid": 1,
+      "variant": "v2m",
+      "vcpus_seen": 2,
+      "cpu_model": "Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:memory:/ecs/f00b37960522480fb92560b72a013690/f00b37960522480fb92560b72a013690-2180324044",
+        "11:freezer:/ecs/f00b37960522480fb92560b72a013690/f00b37960522480fb92560b72a013690-2180324044",
+        "10:blkio:/ecs/f00b37960522480fb92560b72a013690/f00b37960522480fb92560b72a013690-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "f00b37960522480fb92560b72a013690",
+      "az": "us-east-1a",
+      "limits": {
+        "CPU": 2,
+        "Memory": 4096
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.0.89"
+      ]
+    },
+    "seconds": 480,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 0,
+      "others_j": 0.69,
+      "self_j": 50.62,
+      "idle_j": 147.54,
+      "iowait_j": 0.03,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 0.75,
+      "mon_delay_ms": 0.11,
+      "psi_cpu_ms": 2.76,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.12,
+      "drift_ms": 0.28,
+      "main_lag_ms": 21.9
+    },
+    "vcpus_seen": 2
+  },
+  {
+    "step": "03-v2m-cpu-media-200rps",
+    "variant": "v2m",
+    "task": "1546b73b0b704f8287b1f3faa95985bf",
+    "start": {
+      "diag": "start",
+      "t": 1796147684594,
+      "pid": 1,
+      "variant": "v2m",
+      "vcpus_seen": 2,
+      "cpu_model": "Intel(R) Xeon(R) Platinum 8488C",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:cpuset:/ecs/1546b73b0b704f8287b1f3faa95985bf/1546b73b0b704f8287b1f3faa95985bf-2180324044",
+        "11:pids:/ecs/1546b73b0b704f8287b1f3faa95985bf/1546b73b0b704f8287b1f3faa95985bf-2180324044",
+        "10:blkio:/ecs/1546b73b0b704f8287b1f3faa95985bf/1546b73b0b704f8287b1f3faa95985bf-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "1546b73b0b704f8287b1f3faa95985bf",
+      "az": "us-east-1b",
+      "limits": {
+        "CPU": 2,
+        "Memory": 4096
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.1.166"
+      ]
+    },
+    "seconds": 481,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 0.02,
+      "others_j": -0.21,
+      "self_j": 34.55,
+      "idle_j": 163.28,
+      "iowait_j": 0.03,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 0.33,
+      "mon_delay_ms": 0.08,
+      "psi_cpu_ms": 2.55,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.17,
+      "drift_ms": 0.56,
+      "main_lag_ms": 22.26
+    },
+    "vcpus_seen": 2
+  },
+  {
+    "step": "03-v2m-cpu-media-200rps",
+    "variant": "v2m",
+    "task": "f381f1eadbff4dd18aac6e92d43d692c",
+    "start": {
+      "diag": "start",
+      "t": 1796147684586,
+      "pid": 1,
+      "variant": "v2m",
+      "vcpus_seen": 2,
+      "cpu_model": "AMD EPYC 9R14",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:misc:/ecs/f381f1eadbff4dd18aac6e92d43d692c/f381f1eadbff4dd18aac6e92d43d692c-2180324044",
+        "11:freezer:/ecs/f381f1eadbff4dd18aac6e92d43d692c/f381f1eadbff4dd18aac6e92d43d692c-2180324044",
+        "10:hugetlb:/ecs/f381f1eadbff4dd18aac6e92d43d692c/f381f1eadbff4dd18aac6e92d43d692c-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "f381f1eadbff4dd18aac6e92d43d692c",
+      "az": "us-east-1a",
+      "limits": {
+        "CPU": 2,
+        "Memory": 4096
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.0.112"
+      ]
+    },
+    "seconds": 481,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 0.0,
+      "others_j": 4.67,
+      "self_j": 28.69,
+      "idle_j": 169.81,
+      "iowait_j": 0.03,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 0.27,
+      "mon_delay_ms": 0.05,
+      "psi_cpu_ms": 1.73,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.09,
+      "drift_ms": 0.17,
+      "main_lag_ms": 20.27
+    },
+    "vcpus_seen": 2
+  },
+  {
+    "step": "03-v2m-cpu-media-200rps",
+    "variant": "v2m",
+    "task": "271d29f1464e4989932b00447d79a104",
+    "start": {
+      "diag": "start",
+      "t": 1796147685225,
+      "pid": 1,
+      "variant": "v2m",
+      "vcpus_seen": 2,
+      "cpu_model": "AMD EPYC 9R14",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:perf_event:/ecs/271d29f1464e4989932b00447d79a104/271d29f1464e4989932b00447d79a104-2180324044",
+        "11:net_cls,net_prio:/ecs/271d29f1464e4989932b00447d79a104/271d29f1464e4989932b00447d79a104-2180324044",
+        "10:misc:/ecs/271d29f1464e4989932b00447d79a104/271d29f1464e4989932b00447d79a104-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "271d29f1464e4989932b00447d79a104",
+      "az": "us-east-1b",
+      "limits": {
+        "CPU": 2,
+        "Memory": 4096
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.1.63"
+      ]
+    },
+    "seconds": 480,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 0,
+      "others_j": -1.99,
+      "self_j": 28.73,
+      "idle_j": 169.61,
+      "iowait_j": 0.04,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 0.43,
+      "mon_delay_ms": 0.06,
+      "psi_cpu_ms": 2.0,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.15,
+      "drift_ms": 0.19,
+      "main_lag_ms": 20.34
+    },
+    "vcpus_seen": 2
+  },
+  {
+    "step": "03-v2m-cpu-media-200rps",
+    "variant": "v2m",
+    "task": "808c7954804249cba6b9c558bb8f47d6",
+    "start": {
+      "diag": "start",
+      "t": 1796147685007,
+      "pid": 1,
+      "variant": "v2m",
+      "vcpus_seen": 2,
+      "cpu_model": "Intel(R) Xeon(R) 6975P-C",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:hugetlb:/ecs/808c7954804249cba6b9c558bb8f47d6/808c7954804249cba6b9c558bb8f47d6-2180324044",
+        "11:misc:/ecs/808c7954804249cba6b9c558bb8f47d6/808c7954804249cba6b9c558bb8f47d6-2180324044",
+        "10:cpu,cpuacct:/ecs/808c7954804249cba6b9c558bb8f47d6/808c7954804249cba6b9c558bb8f47d6-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "808c7954804249cba6b9c558bb8f47d6",
+      "az": "us-east-1a",
+      "limits": {
+        "CPU": 2,
+        "Memory": 4096
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.0.57"
+      ]
+    },
+    "seconds": 480,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 0.03,
+      "others_j": 3.46,
+      "self_j": 28.79,
+      "idle_j": 169.57,
+      "iowait_j": 0.04,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 0.24,
+      "mon_delay_ms": 0.07,
+      "psi_cpu_ms": 2.0,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.14,
+      "drift_ms": 0.23,
+      "main_lag_ms": 20.23
+    },
+    "vcpus_seen": 2
+  },
+  {
+    "step": "04-v1m-cpu-media-200rps",
+    "variant": "v1m",
+    "task": "ecf39711175041feb1bfa6623622852d",
+    "start": {
+      "diag": "start",
+      "t": 1796148311016,
+      "pid": 1,
+      "variant": "v1m",
+      "vcpus_seen": 2,
+      "cpu_model": "Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:hugetlb:/ecs/ecf39711175041feb1bfa6623622852d/ecf39711175041feb1bfa6623622852d-2180324044",
+        "11:blkio:/ecs/ecf39711175041feb1bfa6623622852d/ecf39711175041feb1bfa6623622852d-2180324044",
+        "10:memory:/ecs/ecf39711175041feb1bfa6623622852d/ecf39711175041feb1bfa6623622852d-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "ecf39711175041feb1bfa6623622852d",
+      "az": "us-east-1a",
+      "limits": {
+        "CPU": 1,
+        "Memory": 2048
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.0.102"
+      ]
+    },
+    "seconds": 480,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 0.46,
+      "others_j": 2.38,
+      "self_j": 52.51,
+      "idle_j": 144.13,
+      "iowait_j": 0.04,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 0.8,
+      "mon_delay_ms": 0.18,
+      "psi_cpu_ms": 3.98,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.12,
+      "drift_ms": 0.72,
+      "main_lag_ms": 23.38
+    },
+    "vcpus_seen": 2
+  },
+  {
+    "step": "04-v1m-cpu-media-200rps",
+    "variant": "v1m",
+    "task": "ef24596eaaf140219be7d99404825235",
+    "start": {
+      "diag": "start",
+      "t": 1796148311577,
+      "pid": 1,
+      "variant": "v1m",
+      "vcpus_seen": 1,
+      "cpu_model": "AMD EPYC 9R14",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:hugetlb:/ecs/ef24596eaaf140219be7d99404825235/ef24596eaaf140219be7d99404825235-2180324044",
+        "11:memory:/ecs/ef24596eaaf140219be7d99404825235/ef24596eaaf140219be7d99404825235-2180324044",
+        "10:pids:/ecs/ef24596eaaf140219be7d99404825235/ef24596eaaf140219be7d99404825235-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "ef24596eaaf140219be7d99404825235",
+      "az": "us-east-1a",
+      "limits": {
+        "CPU": 1,
+        "Memory": 2048
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.0.151"
+      ]
+    },
+    "seconds": 480,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 0,
+      "others_j": -2.62,
+      "self_j": 28.83,
+      "idle_j": 70.0,
+      "iowait_j": 0.02,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 4.44,
+      "mon_delay_ms": 0.28,
+      "psi_cpu_ms": 9.09,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.3,
+      "drift_ms": 0.64,
+      "main_lag_ms": 20.2
+    },
+    "vcpus_seen": 1
+  },
+  {
+    "step": "04-v1m-cpu-media-200rps",
+    "variant": "v1m",
+    "task": "e6b8fdf3124042d1821c113e8c935610",
+    "start": {
+      "diag": "start",
+      "t": 1796148310963,
+      "pid": 1,
+      "variant": "v1m",
+      "vcpus_seen": 2,
+      "cpu_model": "Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:memory:/ecs/e6b8fdf3124042d1821c113e8c935610/e6b8fdf3124042d1821c113e8c935610-2180324044",
+        "11:cpuset:/ecs/e6b8fdf3124042d1821c113e8c935610/e6b8fdf3124042d1821c113e8c935610-2180324044",
+        "10:misc:/ecs/e6b8fdf3124042d1821c113e8c935610/e6b8fdf3124042d1821c113e8c935610-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "e6b8fdf3124042d1821c113e8c935610",
+      "az": "us-east-1b",
+      "limits": {
+        "CPU": 1,
+        "Memory": 2048
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.1.35"
+      ]
+    },
+    "seconds": 480,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 3.47,
+      "others_j": 3.1,
+      "self_j": 54.03,
+      "idle_j": 139.59,
+      "iowait_j": 0.02,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 1.14,
+      "mon_delay_ms": 0.26,
+      "psi_cpu_ms": 4.58,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.12,
+      "drift_ms": 0.98,
+      "main_lag_ms": 24.53
+    },
+    "vcpus_seen": 2
+  },
+  {
+    "step": "04-v1m-cpu-media-200rps",
+    "variant": "v1m",
+    "task": "438452327be345b09a22d7647ec24561",
+    "start": {
+      "diag": "start",
+      "t": 1796148311266,
+      "pid": 1,
+      "variant": "v1m",
+      "vcpus_seen": 2,
+      "cpu_model": "Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:freezer:/ecs/438452327be345b09a22d7647ec24561/438452327be345b09a22d7647ec24561-2180324044",
+        "11:devices:/ecs/438452327be345b09a22d7647ec24561/438452327be345b09a22d7647ec24561-2180324044",
+        "10:cpu,cpuacct:/ecs/438452327be345b09a22d7647ec24561/438452327be345b09a22d7647ec24561-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "438452327be345b09a22d7647ec24561",
+      "az": "us-east-1b",
+      "limits": {
+        "CPU": 1,
+        "Memory": 2048
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.1.118"
+      ]
+    },
+    "seconds": 566,
+    "paused_seconds": 21,
+    "paused_in_boundary": 17,
+    "paused": {
+      "steal_j": 54.67,
+      "others_j": 4.43,
+      "self_j": 52.38,
+      "idle_j": 98.33,
+      "iowait_j": 0.05,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 8.49,
+      "mon_delay_ms": 0.91,
+      "psi_cpu_ms": 10.67,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.14,
+      "drift_ms": 3.9,
+      "main_lag_ms": 546.71
+    },
+    "normal": {
+      "steal_j": 1.46,
+      "others_j": 5.98,
+      "self_j": 53.17,
+      "idle_j": 142.93,
+      "iowait_j": 0.03,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 0.9,
+      "mon_delay_ms": 0.16,
+      "psi_cpu_ms": 4.04,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.14,
+      "drift_ms": 0.96,
+      "main_lag_ms": 24.78
+    },
+    "vcpus_seen": 2
+  },
+  {
+    "step": "06-v1m-cpu-pesada-48rps",
+    "variant": "v1m",
+    "task": "2ff908b01b424142a9a4696aae055947",
+    "start": {
+      "diag": "start",
+      "t": 1796149590069,
+      "pid": 1,
+      "variant": "v1m",
+      "vcpus_seen": 1,
+      "cpu_model": "AMD EPYC 9R14",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:devices:/ecs/2ff908b01b424142a9a4696aae055947/2ff908b01b424142a9a4696aae055947-2180324044",
+        "11:misc:/ecs/2ff908b01b424142a9a4696aae055947/2ff908b01b424142a9a4696aae055947-2180324044",
+        "10:memory:/ecs/2ff908b01b424142a9a4696aae055947/2ff908b01b424142a9a4696aae055947-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "2ff908b01b424142a9a4696aae055947",
+      "az": "us-east-1a",
+      "limits": {
+        "CPU": 1,
+        "Memory": 2048
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.0.205"
+      ]
+    },
+    "seconds": 480,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 0,
+      "others_j": 0.27,
+      "self_j": 34.57,
+      "idle_j": 64.21,
+      "iowait_j": 0.01,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 6.24,
+      "mon_delay_ms": 0.3,
+      "psi_cpu_ms": 11.48,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.16,
+      "drift_ms": 0.66,
+      "main_lag_ms": 35.11
+    },
+    "vcpus_seen": 1
+  },
+  {
+    "step": "06-v1m-cpu-pesada-48rps",
+    "variant": "v1m",
+    "task": "cb4ad864bf424b3d91b77e53829c41e5",
+    "start": {
+      "diag": "start",
+      "t": 1796149590007,
+      "pid": 1,
+      "variant": "v1m",
+      "vcpus_seen": 2,
+      "cpu_model": "Intel(R) Xeon(R) Platinum 8488C",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:misc:/ecs/cb4ad864bf424b3d91b77e53829c41e5/cb4ad864bf424b3d91b77e53829c41e5-2180324044",
+        "11:devices:/ecs/cb4ad864bf424b3d91b77e53829c41e5/cb4ad864bf424b3d91b77e53829c41e5-2180324044",
+        "10:cpu,cpuacct:/ecs/cb4ad864bf424b3d91b77e53829c41e5/cb4ad864bf424b3d91b77e53829c41e5-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "cb4ad864bf424b3d91b77e53829c41e5",
+      "az": "us-east-1b",
+      "limits": {
+        "CPU": 1,
+        "Memory": 2048
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.1.16"
+      ]
+    },
+    "seconds": 480,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 0.01,
+      "others_j": 2.1,
+      "self_j": 38.34,
+      "idle_j": 159.66,
+      "iowait_j": 0.04,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 0.33,
+      "mon_delay_ms": 0.11,
+      "psi_cpu_ms": 2.1,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.18,
+      "drift_ms": 0.7,
+      "main_lag_ms": 34.49
+    },
+    "vcpus_seen": 2
+  },
+  {
+    "step": "06-v1m-cpu-pesada-48rps",
+    "variant": "v1m",
+    "task": "73326c0acb52452d982da9508bea4c0c",
+    "start": {
+      "diag": "start",
+      "t": 1796149599098,
+      "pid": 1,
+      "variant": "v1m",
+      "vcpus_seen": 1,
+      "cpu_model": "AMD EPYC 9R14",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:perf_event:/ecs/73326c0acb52452d982da9508bea4c0c/73326c0acb52452d982da9508bea4c0c-2180324044",
+        "11:memory:/ecs/73326c0acb52452d982da9508bea4c0c/73326c0acb52452d982da9508bea4c0c-2180324044",
+        "10:cpu,cpuacct:/ecs/73326c0acb52452d982da9508bea4c0c/73326c0acb52452d982da9508bea4c0c-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "73326c0acb52452d982da9508bea4c0c",
+      "az": "us-east-1a",
+      "limits": {
+        "CPU": 1,
+        "Memory": 2048
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.0.250"
+      ]
+    },
+    "seconds": 480,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 0.0,
+      "others_j": 0.88,
+      "self_j": 34.59,
+      "idle_j": 64.16,
+      "iowait_j": 0.03,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 5.89,
+      "mon_delay_ms": 0.38,
+      "psi_cpu_ms": 10.82,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.38,
+      "drift_ms": 0.69,
+      "main_lag_ms": 35.75
+    },
+    "vcpus_seen": 1
+  },
+  {
+    "step": "06-v1m-cpu-pesada-48rps",
+    "variant": "v1m",
+    "task": "f80ef8aa57f84507b95ef4cb69f1f08a",
+    "start": {
+      "diag": "start",
+      "t": 1796149601782,
+      "pid": 1,
+      "variant": "v1m",
+      "vcpus_seen": 2,
+      "cpu_model": "Intel(R) Xeon(R) Platinum 8175M CPU @ 2.50GHz",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:pids:/ecs/f80ef8aa57f84507b95ef4cb69f1f08a/f80ef8aa57f84507b95ef4cb69f1f08a-2180324044",
+        "11:freezer:/ecs/f80ef8aa57f84507b95ef4cb69f1f08a/f80ef8aa57f84507b95ef4cb69f1f08a-2180324044",
+        "10:memory:/ecs/f80ef8aa57f84507b95ef4cb69f1f08a/f80ef8aa57f84507b95ef4cb69f1f08a-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "f80ef8aa57f84507b95ef4cb69f1f08a",
+      "az": "us-east-1b",
+      "limits": {
+        "CPU": 1,
+        "Memory": 2048
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.1.156"
+      ]
+    },
+    "seconds": 596,
+    "paused_seconds": 30,
+    "paused_in_boundary": 18,
+    "paused": {
+      "steal_j": 40.33,
+      "others_j": 4.17,
+      "self_j": 65.97,
+      "idle_j": 96.97,
+      "iowait_j": 0.07,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 7.58,
+      "mon_delay_ms": 2.33,
+      "psi_cpu_ms": 11.5,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.07,
+      "drift_ms": 4.9,
+      "main_lag_ms": 488.4
+    },
+    "normal": {
+      "steal_j": 2.17,
+      "others_j": 2.23,
+      "self_j": 62.86,
+      "idle_j": 132.81,
+      "iowait_j": 0.02,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 0.86,
+      "mon_delay_ms": 0.2,
+      "psi_cpu_ms": 3.58,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.06,
+      "drift_ms": 1.05,
+      "main_lag_ms": 56.19
+    },
+    "vcpus_seen": 2
+  },
+  {
+    "step": "07-v2m-cpu-pesada-48rps",
+    "variant": "v2m",
+    "task": "97939842479148f0b9697fa9f36b51d5",
+    "start": {
+      "diag": "start",
+      "t": 1796150236447,
+      "pid": 1,
+      "variant": "v2m",
+      "vcpus_seen": 2,
+      "cpu_model": "Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:freezer:/ecs/97939842479148f0b9697fa9f36b51d5/97939842479148f0b9697fa9f36b51d5-2180324044",
+        "11:pids:/ecs/97939842479148f0b9697fa9f36b51d5/97939842479148f0b9697fa9f36b51d5-2180324044",
+        "10:blkio:/ecs/97939842479148f0b9697fa9f36b51d5/97939842479148f0b9697fa9f36b51d5-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "97939842479148f0b9697fa9f36b51d5",
+      "az": "us-east-1a",
+      "limits": {
+        "CPU": 2,
+        "Memory": 4096
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.0.65"
+      ]
+    },
+    "seconds": 480,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 0,
+      "others_j": 1.2,
+      "self_j": 60.42,
+      "idle_j": 137.86,
+      "iowait_j": 0.03,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 0.5,
+      "mon_delay_ms": 0.13,
+      "psi_cpu_ms": 2.58,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.14,
+      "drift_ms": 0.28,
+      "main_lag_ms": 51.86
+    },
+    "vcpus_seen": 2
+  },
+  {
+    "step": "07-v2m-cpu-pesada-48rps",
+    "variant": "v2m",
+    "task": "39f5cfaf5da4464589bf6cc00666e727",
+    "start": {
+      "diag": "start",
+      "t": 1796150236368,
+      "pid": 1,
+      "variant": "v2m",
+      "vcpus_seen": 2,
+      "cpu_model": "Intel(R) Xeon(R) 6975P-C",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:memory:/ecs/39f5cfaf5da4464589bf6cc00666e727/39f5cfaf5da4464589bf6cc00666e727-2180324044",
+        "11:net_cls,net_prio:/ecs/39f5cfaf5da4464589bf6cc00666e727/39f5cfaf5da4464589bf6cc00666e727-2180324044",
+        "10:devices:/ecs/39f5cfaf5da4464589bf6cc00666e727/39f5cfaf5da4464589bf6cc00666e727-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "39f5cfaf5da4464589bf6cc00666e727",
+      "az": "us-east-1b",
+      "limits": {
+        "CPU": 2,
+        "Memory": 4096
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.1.28"
+      ]
+    },
+    "seconds": 480,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 0.01,
+      "others_j": 1.21,
+      "self_j": 34.1,
+      "idle_j": 164.47,
+      "iowait_j": 0.03,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 0.17,
+      "mon_delay_ms": 0.06,
+      "psi_cpu_ms": 1.75,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.13,
+      "drift_ms": 0.25,
+      "main_lag_ms": 34.82
+    },
+    "vcpus_seen": 2
+  },
+  {
+    "step": "07-v2m-cpu-pesada-48rps",
+    "variant": "v2m",
+    "task": "3cdec06e76894e6cb74f74ba65312bd1",
+    "start": {
+      "diag": "start",
+      "t": 1796150237382,
+      "pid": 1,
+      "variant": "v2m",
+      "vcpus_seen": 2,
+      "cpu_model": "Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:perf_event:/ecs/3cdec06e76894e6cb74f74ba65312bd1/3cdec06e76894e6cb74f74ba65312bd1-2180324044",
+        "11:pids:/ecs/3cdec06e76894e6cb74f74ba65312bd1/3cdec06e76894e6cb74f74ba65312bd1-2180324044",
+        "10:cpuset:/ecs/3cdec06e76894e6cb74f74ba65312bd1/3cdec06e76894e6cb74f74ba65312bd1-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "3cdec06e76894e6cb74f74ba65312bd1",
+      "az": "us-east-1b",
+      "limits": {
+        "CPU": 2,
+        "Memory": 4096
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.1.226"
+      ]
+    },
+    "seconds": 480,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 0.0,
+      "others_j": 1.23,
+      "self_j": 60.43,
+      "idle_j": 137.74,
+      "iowait_j": 0.03,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 0.57,
+      "mon_delay_ms": 0.15,
+      "psi_cpu_ms": 2.43,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.09,
+      "drift_ms": 0.34,
+      "main_lag_ms": 50.61
+    },
+    "vcpus_seen": 2
+  },
+  {
+    "step": "07-v2m-cpu-pesada-48rps",
+    "variant": "v2m",
+    "task": "d451e9fb9cac44608934f7f7b71cf818",
+    "start": {
+      "diag": "start",
+      "t": 1796150246221,
+      "pid": 1,
+      "variant": "v2m",
+      "vcpus_seen": 2,
+      "cpu_model": "Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz",
+      "cgroup_file": "/sys/fs/cgroup/cpu/cpu.stat",
+      "cgroup_stat": [
+        "nr_periods 0",
+        "nr_throttled 0",
+        "throttled_time 0",
+        "nr_bursts 0",
+        "burst_time 0"
+      ],
+      "cpu_max": "-1",
+      "cgroup": [
+        "12:cpu,cpuacct:/ecs/d451e9fb9cac44608934f7f7b71cf818/d451e9fb9cac44608934f7f7b71cf818-2180324044",
+        "11:cpuset:/ecs/d451e9fb9cac44608934f7f7b71cf818/d451e9fb9cac44608934f7f7b71cf818-2180324044",
+        "10:memory:/ecs/d451e9fb9cac44608934f7f7b71cf818/d451e9fb9cac44608934f7f7b71cf818-2180324044"
+      ],
+      "psi": true,
+      "schedstat": true,
+      "kernel": "Linux version 6.1.190 (builder@buildkitsandbox) (x86_64-bottlerocket-linux-gnu-g",
+      "task": "d451e9fb9cac44608934f7f7b71cf818",
+      "az": "us-east-1a",
+      "limits": {
+        "CPU": 2,
+        "Memory": 4096
+      },
+      "ips": [
+        "169.254.172.2",
+        "10.0.0.169"
+      ]
+    },
+    "seconds": 480,
+    "paused_seconds": 0,
+    "paused_in_boundary": 0,
+    "normal": {
+      "steal_j": 0,
+      "others_j": 1.53,
+      "self_j": 58.86,
+      "idle_j": 139.43,
+      "iowait_j": 0.03,
+      "throttled_ms": 0.0,
+      "main_delay_ms": 0.48,
+      "mon_delay_ms": 0.1,
+      "psi_cpu_ms": 2.27,
+      "psi_mem_ms": 0.0,
+      "psi_io_ms": 0.13,
+      "drift_ms": 0.26,
+      "main_lag_ms": 52.04
+    },
+    "vcpus_seen": 2
+  }
+]

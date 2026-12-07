@@ -1,0 +1,9 @@
+config/local.yaml
+node_modules/
+cdk.out/
+results/
+__pycache__/
+.venv/
+infra/cdk.context.json
+*.egg-info/
+.pytest_cache/

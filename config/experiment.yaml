@@ -1,0 +1,238 @@
+# Fonte unica dos parametros do experimento. O CDK, o executor e a analise leem daqui.
+# Valores pessoais (e-mail, conta) ficam em config/local.yaml, fora do Git.
+project: aws-compute-models-benchmark
+region: us-east-1
+
+budget:
+  usd: 100                    # limite mensal; alertas sobre o gasto real
+  alert_percents: [50, 80, 100]
+  forecast_alert_percent: 100 # alerta extra quando a previsao do mes passa do limite
+
+lambda:
+  # Uma funcao (e uma HTTP API) por memoria. As cinco ficam ate o arquivamento final dos logs (make archive):
+  # remover uma apaga o grupo de log dela. A bateria escolhe a memoria pelo memories_mb do perfil.
+  memories_mb: [128, 256, 512, 1024, 1769]
+  timeout_s: 30               # igual ao limite de integracao do HTTP API
+  api_rate_limit: 1000        # req/s por estagio, acima do maior cenario (200); protege contra quem descobrir a URL
+  api_burst_limit: 2000
+  log_retention_days: 30
+
+lambda_pc:
+  # Memoria escolhida no piloto de memoria (16/11/2026, criterio de 3/11): 1769 MB, a unica com p95 abaixo de
+  # 100 ms nos 18 cenarios nas tres janelas. A mesma da Lambda na bateria.
+  memories_mb: [1769]
+  alias_name: live
+  provisioned_concurrency: 22 # N aplicado pelo executor so durante o bloco; cobre 200 RPS a 10 RPS por ambiente
+
+containers:
+  # Mesma unidade nos dois modelos: 1 vCPU. A tarefa do Fargate tem 2 GB; no EC2 a instancia tem 2 GB.
+  port: 8080
+  cpu_units: 1024
+  fargate_memory_mib: 2048
+  ec2_instance_type: c7a.medium
+  ec2_memory_reservation_mib: 1024  # reserva da tarefa no EC2; o app usa menos de 100 MB
+  max_tasks: 20               # teto do servico e do ASG (cotas: Fargate 30 vCPU, EC2 32 vCPU)
+  # Segundo EC2 (modelo ec2-intel), decidido em 17/11/2026: Intel com hyperthreading, da mesma familia de Xeon que o
+  # Fargate pegou. Cada c5.large tem 1 nucleo e 2 threads (2 vCPU); cada tarefa reserva 1 vCPU, entao a vCPU da
+  # tarefa e uma thread, como no Fargate. As tarefas vao sempre aos pares: capacidade multipla de tasks_per_instance.
+  # Fora da bateria desde 17/11/2026: a comparacao e entre modelos, cada um na
+  # opcao atual mais barata. O piloto e o ensaio dele ficam como evidencia; enabled: false nao cria a stack.
+  ec2_intel:
+    enabled: false
+    instance_type: c5.large
+    tasks_per_instance: 2
+    memory_reservation_mib: 1024
+  target_cpu: 0.60            # CPU media por tarefa que o piloto de capacidade mira em cada cenario
+  health_check:               # padroes da AWS: 30 s, 5 checagens e 300 s de drenagem
+    path: /health
+    interval_s: 5
+    timeout_s: 4
+    healthy_threshold: 2
+    unhealthy_threshold: 2
+  deregistration_delay_s: 10
+  log_retention_days: 30
+
+# Tarefas por cenario nos conteineres (cerca de 60% de CPU), do piloto de capacidade de 17/11/2026
+# (piloto-capacidade/2026-11-17-manual-115231, `make capacity`). CPU por requisicao numa tarefa de 1 vCPU:
+# Fargate (Intel Xeon 8259CL) 0,27 / 10,47 / 50,61 ms e EC2 c7a.medium (AMD EPYC 9R14) 0,07 / 5,77 / 28,69 ms
+# em /noop, CPU media e CPU pesada. Formato: modelo -> carga -> taxa -> tarefas.
+capacity:
+  fargate:
+    ping: {5: 1, 10: 1, 25: 1, 50: 1, 100: 1, 200: 1}
+    cpu-media: {5: 1, 10: 1, 25: 1, 50: 1, 100: 2, 200: 4}
+    cpu-pesada: {5: 1, 10: 1, 25: 3, 50: 5, 100: 9, 200: 17}
+  ec2:
+    ping: {5: 1, 10: 1, 25: 1, 50: 1, 100: 1, 200: 1}
+    cpu-media: {5: 1, 10: 1, 25: 1, 50: 1, 100: 1, 200: 2}
+    cpu-pesada: {5: 1, 10: 1, 25: 2, 50: 3, 100: 5, 200: 10}
+  # piloto-capacidade-intel/2026-11-17-manual-144604: c5.large (Intel Xeon Platinum 8124M), 2 tarefas por instancia,
+  # 0,16 / 9,35 / 45,98 ms por requisicao em /noop, CPU media e CPU pesada. Tarefas sempre em pares.
+  ec2-intel:
+    ping: {5: 2, 10: 2, 25: 2, 50: 2, 100: 2, 200: 2}
+    cpu-media: {5: 2, 10: 2, 25: 2, 50: 2, 100: 2, 200: 4}
+    cpu-pesada: {5: 2, 10: 2, 25: 2, 50: 4, 100: 8, 200: 16}
+
+loadgen:
+  instance_type: c7a.large    # 2 vCPU sem creditos de CPU; o piloto do gerador confirma ou troca
+  volume_gb: 16
+  boot_timeout_min: 20        # o deploy espera o wrk2 compilar ate este limite
+  wrk2:
+    repo: https://github.com/giltene/wrk2.git
+    commit: 44a94c17d8e6a0bac8559b53da76848e430cb7a7  # HEAD do master em 14/11/2026
+  timezone: America/Recife
+  # Uma execucao de `bench run` por janela. Janelas nao podem se sobrepor (inicio + limite), e o desligamento
+  # depois da ultima nao pode passar da hora de ligar no dia seguinte.
+  windows:
+    - { name: manha, start: "05:00" }
+    - { name: tarde, start: "12:00" }
+    - { name: noite, start: "19:00" }
+  window_timeout_h: 7         # limite do comando no SSM; o piloto de memoria estima 5,9 h e a bateria, 4,5 h
+  start_lead_min: 15          # liga a instancia antes da janela; desliga este tempo depois do limite da ultima
+  schedules_enabled: false    # ligue so para os dias de teste (e faca deploy da loadgen); a bateria acabou em 20/11
+  schedule_profile: bateria         # perfil do bench que os agendamentos rodam
+  # schedule_until: ultimo dia das janelas, obrigatorio com os agendamentos ligados (param sozinhos depois dele).
+  # Fica de fora agora porque a data ja passou, e um deploy nao deve regravar um fim no passado.
+
+bench:
+  seed: 20261115              # semente da ordem; cada janela sorteia com semente + data + janela
+  # Cargas e taxas da bateria (18 cenarios). Os perfis abaixo podem reduzir.
+  loads:
+    ping: /noop             # latencia da plataforma; /ping e reservado pela HTTP API do API Gateway
+    # /cpu e o faas-fact do FaaSdom, com o resto pela divisao: o tempo cresce com a
+    # raiz de n. Calibrado em 16/11/2026 na Lambda de 1769 MB (1 vCPU), chamadas quentes: 9,9 e 49,8 ms.
+    cpu-media: /cpu?n=20000000000000
+    cpu-pesada: /cpu?n=510000000000000
+  rates: [5, 10, 25, 50, 100, 200]
+  warmup_s: 30
+  duration_s: 180
+  pause_s: 10
+  wrk2:
+    # Uma thread so: o wrk2 com o patch de fase espalha as conexoes de uma thread por igual, mas threads
+    # diferentes comecam juntas e voltariam a alinhar as requisicoes. Uma thread aguenta folgado 200 req/s.
+    threads: 1
+    # Conexoes C = taxa x p99 do aquecimento x fator, entre os limites. Poucas conexoes nas taxas
+    # baixas evitam que o aperto de mao TLS de cada conexao nova entre na medicao.
+    connections_factor: 4
+    min_connections: 4
+    max_connections: 1000
+    warmup_latency_ms: 500    # latencia suposta para o C do aquecimento, que ainda nao tem medida
+    # Os primeiros ~10 s de cada execucao do wrk2 sao calibracao e nao entram no histograma (medido no ensaio
+    # de 15/11/2026): a medicao roda duration_s + calibration_s, e so os duration_s finais contam.
+    calibration_s: 10
+    # Limite do wrk2 para contar uma requisicao como timeout. O padrao (2 s) conta tambem conexoes ociosas
+    # entre requisicoes; 30 s e o limite do API Gateway e da Lambda.
+    timeout_s: 30
+  validation:
+    min_rate_fraction: 0.99   # taxa obtida ao menos 99% da pedida
+    max_generator_cpu: 0.70   # CPU media do gerador durante a medicao
+    # Erros tolerados na medicao: 0,1% das requisicoes, arredondado para cima (99,9% de sucesso). O piloto de
+    # memoria (16/11/2026) teve de 1 a 3 respostas 503/500 do proprio API Gateway e da Lambda em 4,5 mil a
+    # 36 mil requisicoes, com zero erros nas metricas da funcao; os erros ficam nos metadados como metrica.
+    max_error_fraction: 0.001
+  profiles:
+    # Ensaio minimo do fluxo inteiro (minutos, centavos). Nao entra na analise.
+    ensaio-lambda:
+      models: [lambda]
+      memories_mb: [128, 1769]
+      loads: [ping, cpu-media]
+      rates: [5, 50]
+      warmup_s: 5
+      duration_s: 60            # curto demais (20 s) faz a falta de ~20 requisicoes do inicio pesar na taxa
+      pause_s: 2
+    # Piloto de memoria: todas as memorias de lambda.memories_mb, 18 cenarios, uma janela por execucao.
+    piloto-memoria:
+      models: [lambda]
+    # Ensaio dos conteineres com 1 tarefa: confere ALB, troca de capacidade, wrk2 e gravacao.
+    ensaio-conteineres:
+      models: [fargate, ec2]
+      loads: [ping, cpu-media]
+      rates: [5, 50]
+      warmup_s: 5
+      duration_s: 60
+      pause_s: 2
+    # Piloto de capacidade: 1 tarefa por modelo, duas taxas por carga que deixam a tarefa abaixo da saturacao.
+    # O `bench capacity` le a CPU do servico no CloudWatch durante cada medicao e calcula as tarefas da bateria.
+    piloto-capacidade:
+      models: [fargate, ec2]
+      rates_by_load:
+        ping: [100, 200]
+        cpu-media: [25, 50]
+        cpu-pesada: [5, 10]
+    # Piloto e ensaio do segundo EC2 (ec2-intel), acrescentado em 17/11/2026. O piloto roda com 1 instancia (2 tarefas,
+    # uma por thread do mesmo nucleo); as taxas deixam a instancia abaixo da saturacao.
+    piloto-capacidade-intel:
+      models: [ec2-intel]
+      rates_by_load:
+        ping: [100, 200]
+        cpu-media: [50, 100]
+        cpu-pesada: [10, 20]
+    ensaio-intel:
+      models: [ec2-intel]
+      loads: [ping, cpu-pesada]
+      rates: [5, 200]
+      duration_s: 60
+      pause_s: 2
+    # Ensaio da bateria: os quatro modelos, a carga leve e a pesada na menor e na maior taxa, com a capacidade do
+    # piloto. Confere o fluxo inteiro e a capacidade no pior cenario (CPU pesada a 200 req/s). Nao entra na analise.
+    ensaio-bateria:
+      models: [lambda, lambda-pc, fargate, ec2]
+      memories_mb: [1769]
+      loads: [ping, cpu-pesada]
+      rates: [5, 200]
+      duration_s: 60
+      pause_s: 2
+    bateria:
+      models: [lambda, lambda-pc, fargate, ec2]
+      memories_mb: [1769]       # escolhida no piloto de memoria; as outras funcoes ficam ate o arquivamento final
+
+# Cenario de baixa taxa (cold start em funcao do tempo parado). Uma copia identica da Lambda por
+# intervalo, cada uma com a propria HTTP API, e uma copia com PC como controle. A sonda (Lambda chamada pelo
+# EventBridge Scheduler) faz uma requisicao em conexao nova a cada intervalo e grava o resultado no proprio log.
+# A stack lowrate so existe com enabled: true; o PC cobra enquanto ela existir.
+lowrate:
+  enabled: false              # rodou de 18 a 20/11; analisada, arquivada (fim-lowrate) e apagada em 23/11/2026
+  memory_mb: 1769             # a memoria escolhida no piloto de memoria
+  intervals_min: [1, 5, 10, 20]
+  pc_interval_min: 20         # controle com PC: o maior intervalo, onde a Lambda sob demanda mais esfria
+  pc_concurrency: 1
+  start: "2026-11-18T06:00"   # no fuso do gerador (America/Recife)
+  hours: 48                   # 144 amostras no intervalo de 20 min
+  path: /noop
+
+# Rajadas (cold start sob pico subito, metodo do SeBS). Rodam pelo gerador num dia fora das janelas
+# da bateria (make burst-ensaio e make burst). Lambda: reinicio, rajada de `size` simultaneas (todas frias) e outra
+# logo em seguida (todas quentes), `cycles` vezes por memoria e carga. Lambda com PC: controle com pc_control
+# ambientes provisionados e uma rajada de transbordo com pc_spillover (o excedente cai em ambientes sob demanda).
+burst:
+  size: 50
+  cycles: 4                   # 200 frias e 200 quentes por memoria e carga
+  memories_mb: [128, 256, 512, 1024, 1769]  # as funcoes do piloto de memoria seguem implantadas
+  loads: [ping, cpu-media, cpu-pesada]
+  pause_s: 2                  # entre a rajada fria e a quente
+  after_reset_s: 2            # depois do reinicio, antes da rajada fria
+  pc_memory_mb: 1769
+  pc_control: 50              # N igual a rajada: nenhuma requisicao deve ter init no caminho
+  pc_spillover: 25            # N menor que a rajada: ~25 requisicoes transbordam para ambientes frios
+  timeout_s: 35               # acima dos 30 s do API Gateway
+
+# Diagnostico das pausas do Fargate: as tarefas param por cerca de 1 s na virada do minuto
+# quando a CPU esta ocupada. Nao entra na bateria. A stack fargate-diag so existe com enabled: true e e implantada com
+# --exclusively, para nao trocar a instancia do gerador. As variantes com monitor registram os contadores do kernel.
+fargate_diag:
+  enabled: false
+  variants:
+    v1: { cpu_units: 1024, memory_mib: 2048, monitor: false }   # igual a da bateria: reproduz ou nao as pausas
+    v1m: { cpu_units: 1024, memory_mib: 2048, monitor: true }   # a mesma tarefa com o monitor: a causa
+    v2m: { cpu_units: 2048, memory_mib: 4096, monitor: true }   # 2 vCPUs: folga para o que disputa a CPU com o app
+  tasks: 4
+  warmup_s: 30
+  measure_min: 8              # 4 tarefas x 8 viradas de minuto por etapa
+  # A taxa por tarefa e a da bateria (cerca de 60% de 1 vCPU). As duas repeticoes da CPU media invertem a ordem.
+  steps:
+    - { load: cpu-media, rate: 200, variants: [v1, v1m, v2m] }
+    - { load: cpu-media, rate: 200, variants: [v2m, v1m, v1] }
+    - { load: cpu-pesada, rate: 48, variants: [v1m, v2m] }
+
+cost_export:
+  name: bench-cur2
+  prefix: cur2

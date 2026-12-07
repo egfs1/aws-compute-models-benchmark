@@ -1,0 +1,41 @@
+{
+  "title": "Código: desempenho e custo de modelos de execução na AWS (Lambda, Lambda com Provisioned Concurrency, Fargate e EC2)",
+  "upload_type": "software",
+  "description": "<p>Código do trabalho de conclusão de curso \"Desempenho e custo de modelos de execução na AWS: Lambda, Lambda com Provisioned Concurrency, Fargate e EC2\" (Bacharelado em Sistemas de Informação, Universidade Federal Rural de Pernambuco, 2026).</p><p>O repositório traz a API em Node.js executada nos quatro modelos, a infraestrutura em AWS CDK, o programa em Python que executa os testes com o wrk2, coleta os dados e faz as análises de latência e de custo, os preços usados no cálculo e as tabelas e figuras finais. O guia em <code>docs/reproducao.md</code> explica como conferir os resultados sem a AWS e como repetir os testes.</p><p>Os dados brutos estão em <a href=\"https://doi.org/10.5281/zenodo.24952096\">10.5281/zenodo.24952096</a>.</p><p><strong>English summary.</strong> Code for an undergraduate thesis comparing the latency and cost of AWS Lambda, Lambda with Provisioned Concurrency, Amazon ECS on Fargate and Amazon ECS on EC2: the Node.js API, the AWS CDK infrastructure, the Python test runner and analyses, the frozen prices and the final tables and figures. Raw data: <a href=\"https://doi.org/10.5281/zenodo.24952096\">10.5281/zenodo.24952096</a>.</p>",
+  "creators": [
+    {
+      "name": "Souza, Eduardo Gomes Ferreira",
+      "affiliation": "Universidade Federal Rural de Pernambuco"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Nascimento, Rafaella Leandra Souza do",
+      "affiliation": "Universidade Federal Rural de Pernambuco",
+      "type": "Supervisor"
+    }
+  ],
+  "license": "MIT",
+  "language": "por",
+  "keywords": [
+    "computação em nuvem",
+    "serverless",
+    "AWS Lambda",
+    "Provisioned Concurrency",
+    "AWS Fargate",
+    "Amazon ECS",
+    "contêineres",
+    "desempenho",
+    "custo",
+    "cold start",
+    "wrk2"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24952096",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ]
+}

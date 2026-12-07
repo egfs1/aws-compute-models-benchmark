@@ -1,0 +1,618 @@
+{
+ "AWSELB": {
+  "products": {
+   "37CUWUT8GSNQEPUV": {
+    "attributes": {
+     "group": "ELB:Balancing",
+     "groupDescription": "LoadBalancer hourly usage by Application Load Balancer",
+     "location": "US East (N. Virginia)",
+     "locationType": "AWS Region",
+     "operation": "LoadBalancing:Application",
+     "regionCode": "us-east-1",
+     "servicecode": "AWSELB",
+     "servicename": "Elastic Load Balancing",
+     "usagetype": "LoadBalancerUsage"
+    },
+    "productFamily": "Load Balancer-Application",
+    "sku": "37CUWUT8GSNQEPUV"
+   },
+   "4XCKHVEY2F7FVHE3": {
+    "attributes": {
+     "group": "ELB:Balancing",
+     "groupDescription": "LoadBalancer hourly usage by Gateway Load Balancer",
+     "location": "US East (N. Virginia)",
+     "locationType": "AWS Region",
+     "operation": "LoadBalancing:Gateway",
+     "regionCode": "us-east-1",
+     "servicecode": "AWSELB",
+     "servicename": "Elastic Load Balancing",
+     "usagetype": "LoadBalancerUsage"
+    },
+    "productFamily": "Load Balancer-Gateway",
+    "sku": "4XCKHVEY2F7FVHE3"
+   },
+   "6XT9C7FFNQ3T39YK": {
+    "attributes": {
+     "group": "ELB:Balancing",
+     "groupDescription": "LoadBalancer hourly usage by Classic Load Balancer",
+     "location": "US East (N. Virginia)",
+     "locationType": "AWS Region",
+     "operation": "LoadBalancing",
+     "regionCode": "us-east-1",
+     "servicecode": "AWSELB",
+     "servicename": "Elastic Load Balancing",
+     "usagetype": "LoadBalancerUsage"
+    },
+    "productFamily": "Load Balancer",
+    "sku": "6XT9C7FFNQ3T39YK"
+   },
+   "EBFBY6XVZMVA2MJP": {
+    "attributes": {
+     "group": "ELB:Balancing",
+     "groupDescription": "Used Gateway Load Balancer capacity units-hr",
+     "location": "US East (N. Virginia)",
+     "locationType": "AWS Region",
+     "operation": "LoadBalancing:Gateway",
+     "regionCode": "us-east-1",
+     "servicecode": "AWSELB",
+     "servicename": "Elastic Load Balancing",
+     "usagetype": "LCUUsage"
+    },
+    "productFamily": "Load Balancer-Gateway",
+    "sku": "EBFBY6XVZMVA2MJP"
+   },
+   "P2XGEJ8N3KU52WA8": {
+    "attributes": {
+     "group": "ELB:Balancing",
+     "groupDescription": "Used Application Load Balancer capacity units-hr",
+     "location": "US East (N. Virginia)",
+     "locationType": "AWS Region",
+     "operation": "LoadBalancing:Application",
+     "regionCode": "us-east-1",
+     "servicecode": "AWSELB",
+     "servicename": "Elastic Load Balancing",
+     "usagetype": "LCUUsage"
+    },
+    "productFamily": "Load Balancer-Application",
+    "sku": "P2XGEJ8N3KU52WA8"
+   },
+   "XZ2DR556MD28P9WJ": {
+    "attributes": {
+     "group": "ELB:Balancing",
+     "groupDescription": "Used Network Load Balancer capacity units-hr",
+     "location": "US East (N. Virginia)",
+     "locationType": "AWS Region",
+     "operation": "LoadBalancing:Network",
+     "regionCode": "us-east-1",
+     "servicecode": "AWSELB",
+     "servicename": "Elastic Load Balancing",
+     "usagetype": "LCUUsage"
+    },
+    "productFamily": "Load Balancer-Network",
+    "sku": "XZ2DR556MD28P9WJ"
+   },
+   "YKBGGP5EBGDU9T5W": {
+    "attributes": {
+     "group": "ELB:Balancing",
+     "groupDescription": "LoadBalancer hourly usage by Network Load Balancer",
+     "location": "US East (N. Virginia)",
+     "locationType": "AWS Region",
+     "operation": "LoadBalancing:Network",
+     "regionCode": "us-east-1",
+     "servicecode": "AWSELB",
+     "servicename": "Elastic Load Balancing",
+     "usagetype": "LoadBalancerUsage"
+    },
+    "productFamily": "Load Balancer-Network",
+    "sku": "YKBGGP5EBGDU9T5W"
+   }
+  },
+  "publicationDate": "2026-11-11T15:36:21Z",
+  "terms": {
+   "OnDemand": {
+    "37CUWUT8GSNQEPUV": {
+     "37CUWUT8GSNQEPUV.JRTCKXETXF": {
+      "effectiveDate": "2026-11-01T00:00:00Z",
+      "offerTermCode": "JRTCKXETXF",
+      "priceDimensions": {
+       "37CUWUT8GSNQEPUV.JRTCKXETXF.6YS6EN2CT7": {
+        "appliesTo": [],
+        "beginRange": "0",
+        "description": "$0.0225 per Application LoadBalancer-hour (or partial hour)",
+        "endRange": "Inf",
+        "pricePerUnit": {
+         "USD": "0.0225000000"
+        },
+        "rateCode": "37CUWUT8GSNQEPUV.JRTCKXETXF.6YS6EN2CT7",
+        "unit": "Hrs"
+       }
+      },
+      "sku": "37CUWUT8GSNQEPUV",
+      "termAttributes": {}
+     }
+    },
+    "4XCKHVEY2F7FVHE3": {
+     "4XCKHVEY2F7FVHE3.JRTCKXETXF": {
+      "effectiveDate": "2026-11-01T00:00:00Z",
+      "offerTermCode": "JRTCKXETXF",
+      "priceDimensions": {
+       "4XCKHVEY2F7FVHE3.JRTCKXETXF.6YS6EN2CT7": {
+        "appliesTo": [],
+        "beginRange": "0",
+        "description": "$0.0125 per Gateway LoadBalancer-hour (or partial hour) US East (N. Virginia)",
+        "endRange": "Inf",
+        "pricePerUnit": {
+         "USD": "0.0125000000"
+        },
+        "rateCode": "4XCKHVEY2F7FVHE3.JRTCKXETXF.6YS6EN2CT7",
+        "unit": "Hrs"
+       }
+      },
+      "sku": "4XCKHVEY2F7FVHE3",
+      "termAttributes": {}
+     }
+    },
+    "6XT9C7FFNQ3T39YK": {
+     "6XT9C7FFNQ3T39YK.JRTCKXETXF": {
+      "effectiveDate": "2026-11-01T00:00:00Z",
+      "offerTermCode": "JRTCKXETXF",
+      "priceDimensions": {
+       "6XT9C7FFNQ3T39YK.JRTCKXETXF.6YS6EN2CT7": {
+        "appliesTo": [],
+        "beginRange": "0",
+        "description": "$0.025 per LoadBalancer-hour (or partial hour)",
+        "endRange": "Inf",
+        "pricePerUnit": {
+         "USD": "0.0250000000"
+        },
+        "rateCode": "6XT9C7FFNQ3T39YK.JRTCKXETXF.6YS6EN2CT7",
+        "unit": "Hrs"
+       }
+      },
+      "sku": "6XT9C7FFNQ3T39YK",
+      "termAttributes": {}
+     }
+    },
+    "EBFBY6XVZMVA2MJP": {
+     "EBFBY6XVZMVA2MJP.JRTCKXETXF": {
+      "effectiveDate": "2026-11-01T00:00:00Z",
+      "offerTermCode": "JRTCKXETXF",
+      "priceDimensions": {
+       "EBFBY6XVZMVA2MJP.JRTCKXETXF.6YS6EN2CT7": {
+        "appliesTo": [],
+        "beginRange": "0",
+        "description": "$0.0040 per used Gateway load balancer capacity unit-hour (or partial hour) in US East (N. Virginia)",
+        "endRange": "Inf",
+        "pricePerUnit": {
+         "USD": "0.0040000000"
+        },
+        "rateCode": "EBFBY6XVZMVA2MJP.JRTCKXETXF.6YS6EN2CT7",
+        "unit": "LCU-Hrs"
+       }
+      },
+      "sku": "EBFBY6XVZMVA2MJP",
+      "termAttributes": {}
+     }
+    },
+    "P2XGEJ8N3KU52WA8": {
+     "P2XGEJ8N3KU52WA8.JRTCKXETXF": {
+      "effectiveDate": "2026-11-01T00:00:00Z",
+      "offerTermCode": "JRTCKXETXF",
+      "priceDimensions": {
+       "P2XGEJ8N3KU52WA8.JRTCKXETXF.6YS6EN2CT7": {
+        "appliesTo": [],
+        "beginRange": "0",
+        "description": "$0.008 per used Application load balancer capacity unit-hour (or partial hour)",
+        "endRange": "Inf",
+        "pricePerUnit": {
+         "USD": "0.0080000000"
+        },
+        "rateCode": "P2XGEJ8N3KU52WA8.JRTCKXETXF.6YS6EN2CT7",
+        "unit": "LCU-Hrs"
+       }
+      },
+      "sku": "P2XGEJ8N3KU52WA8",
+      "termAttributes": {}
+     }
+    },
+    "XZ2DR556MD28P9WJ": {
+     "XZ2DR556MD28P9WJ.JRTCKXETXF": {
+      "effectiveDate": "2026-11-01T00:00:00Z",
+      "offerTermCode": "JRTCKXETXF",
+      "priceDimensions": {
+       "XZ2DR556MD28P9WJ.JRTCKXETXF.6YS6EN2CT7": {
+        "appliesTo": [],
+        "beginRange": "0",
+        "description": "$0.006 per used Network load balancer capacity unit-hour (or partial hour)",
+        "endRange": "Inf",
+        "pricePerUnit": {
+         "USD": "0.0060000000"
+        },
+        "rateCode": "XZ2DR556MD28P9WJ.JRTCKXETXF.6YS6EN2CT7",
+        "unit": "LCU-Hrs"
+       }
+      },
+      "sku": "XZ2DR556MD28P9WJ",
+      "termAttributes": {}
+     }
+    },
+    "YKBGGP5EBGDU9T5W": {
+     "YKBGGP5EBGDU9T5W.JRTCKXETXF": {
+      "effectiveDate": "2026-11-01T00:00:00Z",
+      "offerTermCode": "JRTCKXETXF",
+      "priceDimensions": {
+       "YKBGGP5EBGDU9T5W.JRTCKXETXF.6YS6EN2CT7": {
+        "appliesTo": [],
+        "beginRange": "0",
+        "description": "$0.0225 per Network LoadBalancer-hour (or partial hour)",
+        "endRange": "Inf",
+        "pricePerUnit": {
+         "USD": "0.0225000000"
+        },
+        "rateCode": "YKBGGP5EBGDU9T5W.JRTCKXETXF.6YS6EN2CT7",
+        "unit": "Hrs"
+       }
+      },
+      "sku": "YKBGGP5EBGDU9T5W",
+      "termAttributes": {}
+     }
+    }
+   }
+  }
+ },
+ "AWSLambda": {
+  "products": {
+   "BMKCD2ZCEYKTYYCB": {
+    "attributes": {
+     "group": "AWS-Lambda-Provisioned-Concurrency",
+     "groupDescription": "Concurrency weighted by memory assigned to function over the period for which it is provisioned, measured in GB-s",
+     "location": "US East (N. Virginia)",
+     "locationType": "AWS Region",
+     "operation": "",
+     "regionCode": "us-east-1",
+     "servicecode": "AWSLambda",
+     "servicename": "AWS Lambda",
+     "usagetype": "Lambda-Provisioned-Concurrency"
+    },
+    "productFamily": "Serverless",
+    "sku": "BMKCD2ZCEYKTYYCB"
+   },
+   "GU2ZS9HVP6QTQ7KE": {
+    "attributes": {
+     "group": "AWS-Lambda-Requests",
+     "groupDescription": "Invocation call for a Lambda function",
+     "location": "US East (N. Virginia)",
+     "locationType": "AWS Region",
+     "operation": "",
+     "regionCode": "us-east-1",
+     "servicecode": "AWSLambda",
+     "servicename": "AWS Lambda",
+     "usagetype": "Request"
+    },
+    "productFamily": "Serverless",
+    "sku": "GU2ZS9HVP6QTQ7KE"
+   },
+   "TG3M4CAGBA3NYQBH": {
+    "attributes": {
+     "group": "AWS-Lambda-Duration",
+     "groupDescription": "Invocation duration weighted by memory assigned to function, measured in GB-s",
+     "location": "US East (N. Virginia)",
+     "locationType": "AWS Region",
+     "operation": "",
+     "regionCode": "us-east-1",
+     "servicecode": "AWSLambda",
+     "servicename": "AWS Lambda",
+     "usagetype": "Lambda-GB-Second"
+    },
+    "productFamily": "Serverless",
+    "sku": "TG3M4CAGBA3NYQBH"
+   },
+   "ZZF88MXYPS4DGSEZ": {
+    "attributes": {
+     "group": "AWS-Lambda-Duration-Provisioned",
+     "groupDescription": "Invocation duration, during provisioned period, weighted by memory assigned to function, measured in GB-s",
+     "location": "US East (N. Virginia)",
+     "locationType": "AWS Region",
+     "operation": "",
+     "regionCode": "us-east-1",
+     "servicecode": "AWSLambda",
+     "servicename": "AWS Lambda",
+     "usagetype": "Lambda-Provisioned-GB-Second"
+    },
+    "productFamily": "Serverless",
+    "sku": "ZZF88MXYPS4DGSEZ"
+   }
+  },
+  "publicationDate": "2026-11-11T22:30:04Z",
+  "terms": {
+   "OnDemand": {
+    "BMKCD2ZCEYKTYYCB": {
+     "BMKCD2ZCEYKTYYCB.JRTCKXETXF": {
+      "effectiveDate": "2026-11-01T00:00:00Z",
+      "offerTermCode": "JRTCKXETXF",
+      "priceDimensions": {
+       "BMKCD2ZCEYKTYYCB.JRTCKXETXF.6YS6EN2CT7": {
+        "appliesTo": [],
+        "beginRange": "0",
+        "description": "AWS Lambda - Provisioned Concurrency - US East (N. Virginia)",
+        "endRange": "Inf",
+        "pricePerUnit": {
+         "USD": "0.0000041667"
+        },
+        "rateCode": "BMKCD2ZCEYKTYYCB.JRTCKXETXF.6YS6EN2CT7",
+        "unit": "Lambda-GB-Second"
+       }
+      },
+      "sku": "BMKCD2ZCEYKTYYCB",
+      "termAttributes": {}
+     }
+    },
+    "GU2ZS9HVP6QTQ7KE": {
+     "GU2ZS9HVP6QTQ7KE.JRTCKXETXF": {
+      "effectiveDate": "2026-11-01T00:00:00Z",
+      "offerTermCode": "JRTCKXETXF",
+      "priceDimensions": {
+       "GU2ZS9HVP6QTQ7KE.JRTCKXETXF.6YS6EN2CT7": {
+        "appliesTo": [],
+        "beginRange": "0",
+        "description": "AWS Lambda - Total Requests - US East (Northern Virginia)",
+        "endRange": "Inf",
+        "pricePerUnit": {
+         "USD": "0.0000002000"
+        },
+        "rateCode": "GU2ZS9HVP6QTQ7KE.JRTCKXETXF.6YS6EN2CT7",
+        "unit": "Requests"
+       }
+      },
+      "sku": "GU2ZS9HVP6QTQ7KE",
+      "termAttributes": {}
+     }
+    },
+    "TG3M4CAGBA3NYQBH": {
+     "TG3M4CAGBA3NYQBH.JRTCKXETXF": {
+      "effectiveDate": "2026-11-01T00:00:00Z",
+      "offerTermCode": "JRTCKXETXF",
+      "priceDimensions": {
+       "TG3M4CAGBA3NYQBH.JRTCKXETXF.CUKFZ388N3": {
+        "appliesTo": [],
+        "beginRange": "0",
+        "description": "AWS Lambda - Total Compute - US East (Northern Virginia)-Tier-1",
+        "endRange": "6000000000",
+        "pricePerUnit": {
+         "USD": "0.0000166667"
+        },
+        "rateCode": "TG3M4CAGBA3NYQBH.JRTCKXETXF.CUKFZ388N3",
+        "unit": "Lambda-GB-Second"
+       },
+       "TG3M4CAGBA3NYQBH.JRTCKXETXF.QZE2SB4KVB": {
+        "appliesTo": [],
+        "beginRange": "6000000000",
+        "description": "AWS Lambda - Total Compute - US East (Northern Virginia)-Tier-2",
+        "endRange": "15000000000",
+        "pricePerUnit": {
+         "USD": "0.0000150000"
+        },
+        "rateCode": "TG3M4CAGBA3NYQBH.JRTCKXETXF.QZE2SB4KVB",
+        "unit": "Lambda-GB-Second"
+       },
+       "TG3M4CAGBA3NYQBH.JRTCKXETXF.V7R92EXG27": {
+        "appliesTo": [],
+        "beginRange": "15000000000",
+        "description": "AWS Lambda - Total Compute - US East (Northern Virginia)-Tier-3",
+        "endRange": "Inf",
+        "pricePerUnit": {
+         "USD": "0.0000133334"
+        },
+        "rateCode": "TG3M4CAGBA3NYQBH.JRTCKXETXF.V7R92EXG27",
+        "unit": "Lambda-GB-Second"
+       }
+      },
+      "sku": "TG3M4CAGBA3NYQBH",
+      "termAttributes": {}
+     }
+    },
+    "ZZF88MXYPS4DGSEZ": {
+     "ZZF88MXYPS4DGSEZ.JRTCKXETXF": {
+      "effectiveDate": "2026-11-01T00:00:00Z",
+      "offerTermCode": "JRTCKXETXF",
+      "priceDimensions": {
+       "ZZF88MXYPS4DGSEZ.JRTCKXETXF.6YS6EN2CT7": {
+        "appliesTo": [],
+        "beginRange": "0",
+        "description": "AWS Lambda - Total Compute (Provisioned) - US East (N. Virginia)",
+        "endRange": "Inf",
+        "pricePerUnit": {
+         "USD": "0.0000097222"
+        },
+        "rateCode": "ZZF88MXYPS4DGSEZ.JRTCKXETXF.6YS6EN2CT7",
+        "unit": "Lambda-GB-Second"
+       }
+      },
+      "sku": "ZZF88MXYPS4DGSEZ",
+      "termAttributes": {}
+     }
+    }
+   }
+  }
+ },
+ "AmazonApiGateway": {
+  "products": {
+   "FC2TWT2UEPTBKVBX": {
+    "attributes": {
+     "description": "HTTP API Requests",
+     "location": "US East (N. Virginia)",
+     "locationType": "AWS Region",
+     "operation": "ApiGatewayHttpApi",
+     "regionCode": "us-east-1",
+     "servicecode": "AmazonApiGateway",
+     "servicename": "Amazon API Gateway",
+     "usagetype": "USE1-ApiGatewayHttpRequest"
+    },
+    "productFamily": "API Calls",
+    "sku": "FC2TWT2UEPTBKVBX"
+   }
+  },
+  "publicationDate": "2026-11-12T21:59:20Z",
+  "terms": {
+   "OnDemand": {
+    "FC2TWT2UEPTBKVBX": {
+     "FC2TWT2UEPTBKVBX.JRTCKXETXF": {
+      "effectiveDate": "2026-11-01T00:00:00Z",
+      "offerTermCode": "JRTCKXETXF",
+      "priceDimensions": {
+       "FC2TWT2UEPTBKVBX.JRTCKXETXF.9NXBCPDZYR": {
+        "appliesTo": [],
+        "beginRange": "0",
+        "description": "$1/million requests - API Gateway HTTP API (first 300 million)",
+        "endRange": "300000000",
+        "pricePerUnit": {
+         "USD": "0.0000010000"
+        },
+        "rateCode": "FC2TWT2UEPTBKVBX.JRTCKXETXF.9NXBCPDZYR",
+        "unit": "Requests"
+       },
+       "FC2TWT2UEPTBKVBX.JRTCKXETXF.Y5DREYKEMT": {
+        "appliesTo": [],
+        "beginRange": "300000000",
+        "description": "$0.9/million requests - API Gateway HTTP API (more than 300 million)",
+        "endRange": "Inf",
+        "pricePerUnit": {
+         "USD": "0.0000009000"
+        },
+        "rateCode": "FC2TWT2UEPTBKVBX.JRTCKXETXF.Y5DREYKEMT",
+        "unit": "Requests"
+       }
+      },
+      "sku": "FC2TWT2UEPTBKVBX",
+      "termAttributes": {}
+     }
+    }
+   }
+  }
+ },
+ "AmazonECS": {
+  "products": {
+   "8CESGAFWKAJ98PME": {
+    "attributes": {
+     "cputype": "perCPU",
+     "location": "US East (N. Virginia)",
+     "locationType": "AWS Region",
+     "operation": "",
+     "regionCode": "us-east-1",
+     "servicecode": "AmazonECS",
+     "servicename": "Amazon Elastic Container Service",
+     "tenancy": "Shared",
+     "usagetype": "USE1-Fargate-vCPU-Hours:perCPU"
+    },
+    "productFamily": "Compute",
+    "sku": "8CESGAFWKAJ98PME"
+   },
+   "PBZNQUSEXZUC34C9": {
+    "attributes": {
+     "location": "US East (N. Virginia)",
+     "locationType": "AWS Region",
+     "memorytype": "perGB",
+     "operation": "",
+     "regionCode": "us-east-1",
+     "servicecode": "AmazonECS",
+     "servicename": "Amazon Elastic Container Service",
+     "tenancy": "Shared",
+     "usagetype": "USE1-Fargate-GB-Hours"
+    },
+    "productFamily": "Compute",
+    "sku": "PBZNQUSEXZUC34C9"
+   }
+  },
+  "publicationDate": "2026-11-11T23:46:23Z",
+  "terms": {
+   "OnDemand": {
+    "8CESGAFWKAJ98PME": {
+     "8CESGAFWKAJ98PME.JRTCKXETXF": {
+      "effectiveDate": "2026-11-01T00:00:00Z",
+      "offerTermCode": "JRTCKXETXF",
+      "priceDimensions": {
+       "8CESGAFWKAJ98PME.JRTCKXETXF.6YS6EN2CT7": {
+        "appliesTo": [],
+        "beginRange": "0",
+        "description": "AWS Fargate - vCPU - US East (N.Virginia)",
+        "endRange": "Inf",
+        "pricePerUnit": {
+         "USD": "0.0404800000"
+        },
+        "rateCode": "8CESGAFWKAJ98PME.JRTCKXETXF.6YS6EN2CT7",
+        "unit": "hours"
+       }
+      },
+      "sku": "8CESGAFWKAJ98PME",
+      "termAttributes": {}
+     }
+    },
+    "PBZNQUSEXZUC34C9": {
+     "PBZNQUSEXZUC34C9.JRTCKXETXF": {
+      "effectiveDate": "2026-11-01T00:00:00Z",
+      "offerTermCode": "JRTCKXETXF",
+      "priceDimensions": {
+       "PBZNQUSEXZUC34C9.JRTCKXETXF.6YS6EN2CT7": {
+        "appliesTo": [],
+        "beginRange": "0",
+        "description": "AWS Fargate - Memory  - US East (N.Virginia)",
+        "endRange": "Inf",
+        "pricePerUnit": {
+         "USD": "0.0044450000"
+        },
+        "rateCode": "PBZNQUSEXZUC34C9.JRTCKXETXF.6YS6EN2CT7",
+        "unit": "hours"
+       }
+      },
+      "sku": "PBZNQUSEXZUC34C9",
+      "termAttributes": {}
+     }
+    }
+   }
+  }
+ },
+ "AmazonVPC": {
+  "products": {
+   "4GQUNXTFWVSGPUZK": {
+    "attributes": {
+     "group": "VPCPublicIPv4Address",
+     "groupDescription": "Hourly charge for In-use Public IPv4 Addresses",
+     "location": "US East (N. Virginia)",
+     "locationType": "AWS Region",
+     "operation": "",
+     "regionCode": "us-east-1",
+     "servicecode": "AmazonVPC",
+     "servicename": "Amazon Virtual Private Cloud",
+     "usagetype": "USE1-PublicIPv4:InUseAddress"
+    },
+    "sku": "4GQUNXTFWVSGPUZK"
+   }
+  },
+  "publicationDate": "2026-11-05T18:19:45Z",
+  "terms": {
+   "OnDemand": {
+    "4GQUNXTFWVSGPUZK": {
+     "4GQUNXTFWVSGPUZK.JRTCKXETXF": {
+      "effectiveDate": "2026-11-01T00:00:00Z",
+      "offerTermCode": "JRTCKXETXF",
+      "priceDimensions": {
+       "4GQUNXTFWVSGPUZK.JRTCKXETXF.6YS6EN2CT7": {
+        "appliesTo": [],
+        "beginRange": "0",
+        "description": "$0.005 per In-use public IPv4 address per hour",
+        "endRange": "Inf",
+        "pricePerUnit": {
+         "USD": "0.0050000000"
+        },
+        "rateCode": "4GQUNXTFWVSGPUZK.JRTCKXETXF.6YS6EN2CT7",
+        "unit": "Hrs"
+       }
+      },
+      "sku": "4GQUNXTFWVSGPUZK",
+      "termAttributes": {}
+     }
+    }
+   }
+  }
+ }
+}

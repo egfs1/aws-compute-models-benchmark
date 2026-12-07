@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bench"
+version = "0.1.0"
+description = "Executor e coleta do aws-compute-models-benchmark"
+requires-python = ">=3.11"
+dependencies = ["boto3", "PyYAML"]
+
+[project.scripts]
+bench = "bench.cli:main"
+
+[tool.setuptools]
+packages = ["bench"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

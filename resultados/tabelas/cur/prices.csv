@@ -1,0 +1,13 @@
+item,snapshot_usd,cur_rates,equal
+alb.hour,0.0225,0.0225,True
+alb.lcu_hour,0.008,0.008,True
+apigw.http_request,1e-06,1e-06,True
+ebs.gp3_gb_month,0.08,0.08,True
+ec2.c7a.medium_hour,0.05132,0.05132,True
+fargate.gb_hour,0.004445,0.004445,True
+fargate.vcpu_hour,0.04048,0.04048,True
+lambda.gb_second,1.66667e-05,1.66667e-05,True
+lambda.pc_duration_gb_second,9.7222e-06,9.7222e-06,True
+lambda.pc_gb_second,4.1667e-06,4.1667e-06,True
+lambda.request,2e-07,2e-07,True
+vpc.public_ipv4_hour,0.005,0.005,True

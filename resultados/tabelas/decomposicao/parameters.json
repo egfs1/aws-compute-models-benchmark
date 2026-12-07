@@ -1,0 +1,39 @@
+{
+  "runs": [
+    "bateria/2026-11-17-noite-220005",
+    "bateria/2026-11-18-manha-080028",
+    "bateria/2026-11-18-noite-220004",
+    "bateria/2026-11-18-tarde-150001",
+    "bateria/2026-11-19-manha-080028",
+    "bateria/2026-11-19-noite-220004",
+    "bateria/2026-11-19-tarde-150001",
+    "bateria/2026-11-20-manha-080028",
+    "bateria/2026-11-20-noite-220004",
+    "bateria/2026-11-20-tarde-150001"
+  ],
+  "tests": 720,
+  "alb": {
+    "fargate": {
+      "files": 376,
+      "outside_tests": 468198,
+      "unparsed_or_no_target": 548
+    },
+    "ec2": {
+      "files": 360,
+      "outside_tests": 468560,
+      "unparsed_or_no_target": 239
+    }
+  },
+  "coverage_warn": [
+    0.98,
+    1.02
+  ],
+  "warnings": [
+    "bateria/2026-11-18-manha-080028/056-fargate-cpu-media-200rps: 36000 requisicoes no servidor para 35000 no histograma (102,9%)",
+    "bateria/2026-11-18-tarde-150001/071-fargate-cpu-pesada-100rps: 17996 requisicoes no servidor para 17607 no histograma (102,2%)",
+    "bateria/2026-11-19-tarde-150001/001-fargate-cpu-media-200rps: 36000 requisicoes no servidor para 34999 no histograma (102,9%)",
+    "bateria/2026-11-20-manha-080028/071-fargate-cpu-pesada-200rps: 35991 requisicoes no servidor para 35002 no histograma (102,8%)",
+    "bateria/2026-11-20-tarde-150001/040-fargate-cpu-pesada-200rps: 35993 requisicoes no servidor para 35058 no histograma (102,7%)",
+    "bateria/2026-11-18-noite-220004/037-ec2-ping-100rps: 16803 requisicoes no servidor para 17998 no histograma (93,4%)"
+  ]
+}

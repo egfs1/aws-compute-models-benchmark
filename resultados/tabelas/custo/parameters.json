@@ -1,0 +1,38 @@
+{
+  "runs": [
+    "bateria/2026-11-17-noite-220005",
+    "bateria/2026-11-18-manha-080028",
+    "bateria/2026-11-18-noite-220004",
+    "bateria/2026-11-18-tarde-150001",
+    "bateria/2026-11-19-manha-080028",
+    "bateria/2026-11-19-noite-220004",
+    "bateria/2026-11-19-tarde-150001",
+    "bateria/2026-11-20-manha-080028",
+    "bateria/2026-11-20-noite-220004",
+    "bateria/2026-11-20-tarde-150001"
+  ],
+  "pricing": "snapshot-2026-11-15.json",
+  "hours_per_month": 720,
+  "billed_ms": {
+    "lambda/cpu-media": 11.97380846572603,
+    "lambda/cpu-pesada": 52.125162926229024,
+    "lambda/ping": 2.024551383500527,
+    "lambda-pc/cpu-media": 11.870909971468524,
+    "lambda-pc/cpu-pesada": 51.743703324117874,
+    "lambda-pc/ping": 2.016439505597212
+  },
+  "lcu_per_rps": {
+    "ec2/cpu-media": 0.0016092038999967815,
+    "ec2/cpu-pesada": 0.00161999999999676,
+    "ec2/ping": 0.0014651999999970695,
+    "fargate/cpu-media": 0.0016262635499967476,
+    "fargate/cpu-pesada": 0.0016344539999967314,
+    "fargate/ping": 0.0014795999999970405
+  },
+  "pc_cheapest_without_cold_start_until_rps": {
+    "ping": 9.09,
+    "cpu-media": 9.09,
+    "cpu-pesada": 7.52
+  },
+  "warnings": []
+}

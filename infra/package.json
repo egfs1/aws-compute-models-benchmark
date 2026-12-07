@@ -1,0 +1,21 @@
+{
+  "name": "aws-compute-models-benchmark-infra",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "synth": "cdk synth --strict",
+    "test": "node --import tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "2.275.0",
+    "constructs": "10.8.1",
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "aws-cdk": "2.1147.0",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  }
+}
